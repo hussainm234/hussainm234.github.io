@@ -1,0 +1,14 @@
+---
+title: "hobbies"
+format: html
+---
+
+# playing with rubiks cube
+I enjoy solving puzzles and typically try to time myself solving a cube of different shapes and sized on my free time. 
+![rubiks cube](rubiks.png)
+
+# watching movies and shows
+I spend my free time watching movies and shows if I am not playing video games or working out at the gym.  
+
+# going to the gym
+I spend like 4-5 days a week and it helps me with keeping my mind clear. I typically focus on a split of weightlifting and cardio every time i workout. I have seen a lot of progress over the past couple months and enjoy tracking improvement in my lifts over time.

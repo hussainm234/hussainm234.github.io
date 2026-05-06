@@ -1,0 +1,28 @@
+---
+title: "Hossein Mohammadi"
+about: 
+  template: jolla
+  image: Capture2.png
+  links: 
+    - icon: envelope
+      text: Email
+      href: mailto:hosseinmohammadi@gmail.com
+    - icon: github
+      text: Github
+      href: https://github.com/hussainm234
+---
+
+This is a Quarto website.
+
+## Skills
+- Python
+- C/C++
+- Javascript/Typescript
+- R
+
+## Education
+- University of Colorado Denver
+- Major: B.S. in Computer Science
+- Minor: Data Science
+
+
